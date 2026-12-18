@@ -1,0 +1,18 @@
+[package]
+name = "ara1759"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1759 Judo Throw Notebook - local-first, trilingual EN/PT/ES, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1759"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1759"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
